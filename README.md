@@ -4,7 +4,7 @@ A ROS 2 Jazzy and Gazebo Harmonic simulation of a desktop SO-101 arm that transf
 
 ![Gazebo workcell](evidence/grippers/packed.png)
 
-[Open the 10-image development gallery](evidence/gripper-gallery.html) · [Download PNGs](evidence/gripper-images.zip)
+[Download the 10-image development gallery](evidence/gripper-images.zip) · [Gallery HTML](evidence/gripper-gallery.html)
 
 ## What is included
 
@@ -16,6 +16,14 @@ A ROS 2 Jazzy and Gazebo Harmonic simulation of a desktop SO-101 arm that transf
 - [Verification report](evidence/verification.md) and [joint and sequence log](evidence/grippers/sequence.txt)
 
 The carton measures 100 × 50 × 20 mm. The bottle is 50 mm in diameter and 150 mm tall. Both are simulated at 200 g. The tray layout is provisional.
+
+### Development views
+
+| Carton rack and pinion | Tool-changing station |
+| --- | --- |
+| ![Carton drive](evidence/grippers/flat-drive.png) | ![Tool station](evidence/grippers/station.png) |
+
+![Conveyor detail](evidence/conveyor-detail.png)
 
 ## Run on Ubuntu 24.04
 
