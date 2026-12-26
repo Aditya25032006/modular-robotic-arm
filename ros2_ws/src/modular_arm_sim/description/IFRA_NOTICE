@@ -1,0 +1,4 @@
+IFRA Group, Cranfield University, IFRA_ConveyorBelt, commit 2316a81
+https://github.com/IFRA-Cranfield/IFRA_ConveyorBelt
+Apache-2.0. The conveyor_belt.stl file is unchanged and renamed ifra.stl.
+The SDF applies independent desktop dimensions and rotates the mesh.

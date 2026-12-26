@@ -1,0 +1,283 @@
+<sdf version="1.9">
+  <world name="pharma_cell">
+    <gravity>0 0 -9.81</gravity>
+    <plugin filename="libgz-sim8-physics-system.so" name="gz::sim::systems::Physics" />
+    <plugin filename="libgz-sim8-user-commands-system.so" name="gz::sim::systems::UserCommands" />
+    <plugin filename="libgz-sim8-scene-broadcaster-system.so" name="gz::sim::systems::SceneBroadcaster" />
+    <plugin filename="libgz-sim8-sensors-system.so" name="gz::sim::systems::Sensors">
+      <render_engine>ogre</render_engine>
+    </plugin>
+    <light name="sun" type="directional">
+      <pose>0 0 3 0 0 0</pose>
+      <diffuse>0.9 0.9 0.9 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <direction>-0.3 0.2 -1</direction>
+    </light>
+    <model name="floor">
+      <static>true</static>
+      <pose>0 0 -0.025 0 0 0</pose>
+      <link name="body">
+        <visual name="floor_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>2 2 0.05</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.32 0.36 0.4 1</ambient>
+            <diffuse>0.32 0.36 0.4 1</diffuse>
+          </material>
+        </visual>
+        <collision name="floor_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>2 2 0.05</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <model name="dock_R1">
+      <static>true</static>
+      <pose>0.281 0 0.1 0 0 0.000756</pose>
+      <link name="body">
+        <visual name="db_frame">
+          <geometry>
+            <mesh>
+              <uri>model://modular_arm_sim/meshes/tc_db_frame.stl</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material name="db_frame">
+            <ambient>0.18 0.24 0.30 1</ambient>
+            <diffuse>0.18 0.24 0.30 1</diffuse>
+          </material>
+        </visual>
+        <visual name="db_bar_front">
+          <geometry>
+            <mesh>
+              <uri>model://modular_arm_sim/meshes/tc_db_bar_front.stl</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material name="db_bar_front">
+            <ambient>0.18 0.24 0.30 1</ambient>
+            <diffuse>0.18 0.24 0.30 1</diffuse>
+          </material>
+        </visual>
+        <visual name="db_bar_back">
+          <geometry>
+            <mesh>
+              <uri>model://modular_arm_sim/meshes/tc_db_bar_back.stl</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material name="db_bar_back">
+            <ambient>0.18 0.24 0.30 1</ambient>
+            <diffuse>0.18 0.24 0.30 1</diffuse>
+          </material>
+        </visual>
+        <visual name="dock_post_asbuilt">
+          <geometry>
+            <mesh>
+              <uri>model://modular_arm_sim/meshes/tc_dock_post_asbuilt.stl</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material name="dock_post_asbuilt">
+            <ambient>0.31 0.43 0.49 1</ambient>
+            <diffuse>0.31 0.43 0.49 1</diffuse>
+          </material>
+        </visual>
+        <visual name="cradle_col_L">
+          <geometry>
+            <mesh>
+              <uri>model://modular_arm_sim/meshes/tc_cradle_col_L.stl</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material name="cradle_col_L">
+            <ambient>0.31 0.43 0.49 1</ambient>
+            <diffuse>0.31 0.43 0.49 1</diffuse>
+          </material>
+        </visual>
+        <visual name="cradle_col_R">
+          <geometry>
+            <mesh>
+              <uri>model://modular_arm_sim/meshes/tc_cradle_col_R.stl</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material name="cradle_col_R">
+            <ambient>0.31 0.43 0.49 1</ambient>
+            <diffuse>0.31 0.43 0.49 1</diffuse>
+          </material>
+        </visual>
+        <visual name="stop_pad_L">
+          <geometry>
+            <mesh>
+              <uri>model://modular_arm_sim/meshes/tc_stop_pad_L.stl</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material name="stop_pad_L">
+            <ambient>0.31 0.43 0.49 1</ambient>
+            <diffuse>0.31 0.43 0.49 1</diffuse>
+          </material>
+        </visual>
+        <visual name="stop_pad_R">
+          <geometry>
+            <mesh>
+              <uri>model://modular_arm_sim/meshes/tc_stop_pad_R.stl</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material name="stop_pad_R">
+            <ambient>0.31 0.43 0.49 1</ambient>
+            <diffuse>0.31 0.43 0.49 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="FR1">
+      <static>true</static>
+      <pose>0.274 0 0.135 0 -1.570796327 0.000756</pose>
+      <link name="body">
+        <visual name="body">
+          <geometry>
+            <mesh>
+              <uri>model://modular_arm_sim/meshes/tc_body.stl</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material name="body">
+            <ambient>0.95 0.48 0.085 1</ambient>
+            <diffuse>0.95 0.48 0.085 1</diffuse>
+          </material>
+        </visual>
+        <visual name="cover">
+          <geometry>
+            <mesh>
+              <uri>model://modular_arm_sim/meshes/tc_cover.stl</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material name="cover">
+            <ambient>0.95 0.48 0.085 1</ambient>
+            <diffuse>0.95 0.48 0.085 1</diffuse>
+          </material>
+        </visual>
+        <visual name="pinion">
+          <geometry>
+            <mesh>
+              <uri>model://modular_arm_sim/meshes/tc_pinion.stl</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material name="pinion">
+            <ambient>0.95 0.48 0.085 1</ambient>
+            <diffuse>0.95 0.48 0.085 1</diffuse>
+          </material>
+        </visual>
+        <visual name="shaft">
+          <geometry>
+            <mesh>
+              <uri>model://modular_arm_sim/meshes/tc_shaft.stl</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material name="shaft">
+            <ambient>0.95 0.48 0.085 1</ambient>
+            <diffuse>0.95 0.48 0.085 1</diffuse>
+          </material>
+        </visual>
+        <visual name="rotor">
+          <geometry>
+            <mesh>
+              <uri>model://modular_arm_sim/meshes/tc_rotor.stl</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material name="rotor">
+            <ambient>0.95 0.48 0.085 1</ambient>
+            <diffuse>0.95 0.48 0.085 1</diffuse>
+          </material>
+        </visual>
+        <visual name="plate">
+          <geometry>
+            <mesh>
+              <uri>model://modular_arm_sim/meshes/tc_plate.stl</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material name="plate">
+            <ambient>0.95 0.48 0.085 1</ambient>
+            <diffuse>0.95 0.48 0.085 1</diffuse>
+          </material>
+        </visual>
+        <visual name="pins">
+          <geometry>
+            <mesh>
+              <uri>model://modular_arm_sim/meshes/tc_pins.stl</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material name="pins">
+            <ambient>0.12 0.17 0.20 1</ambient>
+            <diffuse>0.12 0.17 0.20 1</diffuse>
+          </material>
+        </visual>
+        <visual name="jaw1">
+          <geometry>
+            <mesh>
+              <uri>model://modular_arm_sim/meshes/tc_jaw1.stl</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material name="jaw1">
+            <ambient>0.12 0.17 0.20 1</ambient>
+            <diffuse>0.12 0.17 0.20 1</diffuse>
+          </material>
+        </visual>
+        <visual name="jaw2">
+          <geometry>
+            <mesh>
+              <uri>model://modular_arm_sim/meshes/tc_jaw2.stl</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material name="jaw2">
+            <ambient>0.12 0.17 0.20 1</ambient>
+            <diffuse>0.12 0.17 0.20 1</diffuse>
+          </material>
+        </visual>
+        <visual name="finray1">
+          <geometry>
+            <mesh>
+              <uri>model://modular_arm_sim/meshes/tc_finray1.stl</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material name="finray1">
+            <ambient>0.12 0.17 0.20 1</ambient>
+            <diffuse>0.12 0.17 0.20 1</diffuse>
+          </material>
+        </visual>
+        <visual name="finray2">
+          <geometry>
+            <mesh>
+              <uri>model://modular_arm_sim/meshes/tc_finray2.stl</uri>
+              <scale>0.001 0.001 0.001</scale>
+            </mesh>
+          </geometry>
+          <material name="finray2">
+            <ambient>0.12 0.17 0.20 1</ambient>
+            <diffuse>0.12 0.17 0.20 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+  </world>
+</sdf>

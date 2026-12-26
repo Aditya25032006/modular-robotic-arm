@@ -1,0 +1,46 @@
+[gazebo-1] CellLock tool_flat rack_mm=0,0 pinion_rad=0
+[gazebo-1] CellLock tool_round rack_mm=0,0 pinion_rad=0
+[pick_place-9] [INFO] [1798284263.392348681] [pick_place]: Dock height verified at 0 mm above seat
+[gazebo-1] CellLock tool_flat gap_mm=0.000157038
+[gazebo-1] CellLock command=tool_flat accepted=1 max_drift_mm=0
+[pick_place-9] [INFO] [1798284281.243447739] [pick_place]: Dock height verified at 105 mm above seat
+[pick_place-9] [INFO] [1798284291.676920195] [pick_place]: Fixed wrist joint: tool_flat
+[gazebo-1] CellLock command=close accepted=1 max_drift_mm=1.36349e-05
+[gazebo-1] CellLock tool_flat rack_mm=4.992,4.992 pinion_rad=0.4992
+[gazebo-1] CellLock block_1 gap_mm=0.000538406
+[gazebo-1] CellLock command=block_1 accepted=1 max_drift_mm=1.36349e-05
+[pick_place-9] [INFO] [1798284305.550651019] [pick_place]: Fixed grasp: block_1
+[gazebo-1] CellLock tool_flat rack_mm=5,5 pinion_rad=0.5
+[gazebo-1] CellLock command=release accepted=1 max_drift_mm=1.36349e-05
+[gazebo-1] CellLock command=open accepted=1 max_drift_mm=1.36349e-05
+[gazebo-1] CellLock tool_flat rack_mm=0.008,0.008 pinion_rad=0.0008
+[pick_place-9] [INFO] [1798284334.294493691] [pick_place]: Released and cleared: block_1
+[gazebo-1] CellLock command=close accepted=1 max_drift_mm=1.36349e-05
+[gazebo-1] CellLock tool_flat rack_mm=4.992,4.992 pinion_rad=0.4992
+[gazebo-1] CellLock block_2 gap_mm=0.00397343
+[gazebo-1] CellLock command=block_2 accepted=1 max_drift_mm=1.36349e-05
+[pick_place-9] [INFO] [1798284359.651085641] [pick_place]: Fixed grasp: block_2
+[gazebo-1] CellLock tool_flat rack_mm=5,5 pinion_rad=0.5
+[gazebo-1] CellLock command=release accepted=1 max_drift_mm=1.36349e-05
+[gazebo-1] CellLock command=open accepted=1 max_drift_mm=1.36349e-05
+[gazebo-1] CellLock tool_flat rack_mm=0.008,0.008 pinion_rad=0.0008
+[pick_place-9] [INFO] [1798284384.238752484] [pick_place]: Released and cleared: block_2
+[pick_place-9] [INFO] [1798284424.882301248] [pick_place]: Dock height verified at 0 mm above seat
+[gazebo-1] CellLock command=park accepted=1 max_drift_mm=1.36349e-05
+[pick_place-9] [INFO] [1798284446.988773929] [pick_place]: Parked tool_flat
+[pick_place-9] [INFO] [1798284517.461350498] [pick_place]: Dock height verified at 0 mm above seat
+[gazebo-1] CellLock tool_round gap_mm=0.000178306
+[gazebo-1] CellLock command=tool_round accepted=1 max_drift_mm=0
+[pick_place-9] [INFO] [1798284533.514413917] [pick_place]: Dock height verified at 105 mm above seat
+[pick_place-9] [INFO] [1798284543.993379357] [pick_place]: Fixed wrist joint: tool_round
+[gazebo-1] CellLock command=close accepted=1 max_drift_mm=3.83226e-05
+[gazebo-1] CellLock tool_round rack_mm=4.992,4.992 pinion_rad=0.4992
+[gazebo-1] CellLock cylinder_1 gap_mm=0.0115263
+[gazebo-1] CellLock command=cylinder_1 accepted=1 max_drift_mm=3.83226e-05
+[pick_place-9] [INFO] [1798284558.369464490] [pick_place]: Fixed grasp: cylinder_1
+[gazebo-1] CellLock tool_round rack_mm=5,5 pinion_rad=0.5
+[gazebo-1] CellLock command=release accepted=1 max_drift_mm=3.83226e-05
+[gazebo-1] CellLock command=open accepted=1 max_drift_mm=3.83226e-05
+[gazebo-1] CellLock tool_round rack_mm=0.008,0.008 pinion_rad=0.0008
+[pick_place-9] [INFO] [1798284586.324224710] [pick_place]: Released and cleared: cylinder_1
+[pick_place-9] [INFO] [1798284586.326903490] [pick_place]: Simulation sequence complete. Minimum sampled tray clearance 2.76 mm

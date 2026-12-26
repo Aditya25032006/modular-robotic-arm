@@ -1,0 +1,9 @@
+The SO-101 arm description and meshes are adapted from
+https://github.com/chaseab/SO-ARM100 (revision e9ea02e).
+See UPSTREAM_LICENSE.txt for the Apache License 2.0.
+The simulation removes the original moving jaw, simplifies the wrist housing,
+adds a fixed pedestal transform and ros2_control interfaces, and uses separate
+kinematic tool models. The original files remain in repos/SO-ARM100.
+The tool-changer concept is based on https://github.com/chaseab/so101-toolchanger
+(revision d9002d6). Its hardware, code and documentation retain their respective
+licenses in that checkout. The simulation's tool geometry is simplified.

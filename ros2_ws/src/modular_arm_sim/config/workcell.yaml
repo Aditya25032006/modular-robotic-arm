@@ -1,0 +1,10 @@
+# Provisional box slots in world coordinates, metres.
+# The box floor is at z=0.002 m and the interior is 0.160 x 0.170 x 0.038 m.
+pick_place:
+  ros__parameters:
+    block_slots: [0.20, 0.10, 0.012, 0.20, 0.10, 0.032]
+    cylinder_slot: [0.20, 0.18, 0.077]
+    conveyor_kp: 1.8
+    conveyor_ki: 0.15
+    conveyor_kd: 0.02
+    conveyor_speed_limit: 0.055

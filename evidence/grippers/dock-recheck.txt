@@ -1,0 +1,12 @@
+tool_flat 13560 samples, 1998 distinct poses near dock, 0 seated contact pairs, 0 other intersections
+local start/end (mm) [[-7.5, 0.006, 0.05], [-7.5, 0.006, 0.053]]
+final offset from seat (mm) 0.0033
+5 mm crossings [[-7.47, 0.01, 4.95], [-7.45, 0.01, 5.01]]
+50 mm crossings [[-7.46, 0.01, 49.89], [-7.46, 0.01, 50.04]]
+100 mm crossings [[-7.47, 0.01, 99.89], [-7.48, 0.03, 100.09]]
+tool_round 13560 samples, 1935 distinct poses near dock, 0 seated contact pairs, 0 other intersections
+local start/end (mm) [[-7.5, 0.006, 0.05], [-7.5, 0.006, 0.051]]
+final offset from seat (mm) 0.0013
+5 mm crossings [[-7.47, 0.01, 4.99], [-7.45, 0.01, 5.06]]
+50 mm crossings [[-7.46, 0.01, 49.86], [-7.46, 0.01, 50.12]]
+100 mm crossings [[-7.47, 0.01, 99.92], [-7.48, -0.02, 100.09]]
